@@ -1,10 +1,10 @@
-# RoBrew 3.0 – build 3014: wat je moet doen
+# RoBrew 3.1 (build 3100): wat je moet doen
 
 Drie stappen, in deze volgorde.
 
 ## Stap 1 – Server op de VPS
 
-1. Kopieer deze twee bestanden van je pc naar de VPS, over de oude heen (heb je dat voor 3013 al gedaan, sla stap 1 dan over: de server is voor 3014 niet veranderd):
+1. Kopieer deze twee bestanden van je pc naar de VPS, over de oude heen (heb je dat voor 3013 al gedaan, sla stap 1 dan over: de server is voor 3.1 niet veranderd):
    - `C:\Users\memez\goblocks3d\server\goblocks_server.py`
    - `C:\Users\memez\goblocks3d\server\admin_panel.py`
 2. Herstart de server.
@@ -17,20 +17,20 @@ Niet aankomen: `key.pem`, het databestand en `admin_token.txt` blijven op de VPS
 1. Open **Published games**.
 2. Typ een titel of maker in het zoekvak en klik **Search**.
 3. Klik **Remove** bij elke game die weg moet (voorgoed), of **Hide** om hem alleen uit Discover te halen.
-4. Open **App update** en zet **Required build** op `3014`.
+4. Open **App update** en zet **Latest version** op `3.1` en **Required build** op `3100`.
    Oudere apps (ook 2.9) komen dan niet meer online en kunnen niets meer publiceren.
 
 ## Stap 3 – Nieuwe app in de GitHub-release
 
-1. Open de release **RoBrew 3.0** (tag `v3.0`) en klik **Edit**.
-2. Verwijder de oude `RoBrew.cia` en `RoBrew.3dsx`.
+1. Maak een nieuwe release: **Draft a new release**, tag `v3.1`, titel **RoBrew 3.1**.
+2. (De oude release 3.0 mag blijven staan of weg.)
 3. Sleep de nieuwe erin vanaf je pc: `C:\Users\memez\goblocks3d\RoBrew.cia` en `RoBrew.3dsx`
-   (dezelfde bestanden staan ook in deze repo in de map `build3014`).
-4. Klik **Update release**.
+   (dezelfde bestanden staan ook in deze repo in de map `v3.1`).
+4. Klik **Publish release**.
 
 De map `server` komt nooit op GitHub.
 
-## Wat er in build 3014 zit
+## Wat er in 3.1 zit
 
 - ForceField zoals in Roblox: blauwe gevulde bol met witte spikkels.
 - Scripts: `RoBrew.GetHost()`, `RoBrew.IsHost()`, `RoBrew.GetServerSeed()`, `RoBrew.SeedFromName(naam)`;
