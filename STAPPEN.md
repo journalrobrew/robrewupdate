@@ -1,4 +1,4 @@
-# RoBrew 3.1 (build 3102): wat je moet doen
+# RoBrew 3.1 (build 3103): wat je moet doen
 
 Drie stappen, in deze volgorde.
 
@@ -7,8 +7,8 @@ Drie stappen, in deze volgorde.
 1. Kopieer dit bestand van je pc naar de VPS, over het oude heen:
    - `C:\Users\memez\goblocks3d\server\goblocks_server.py`
 2. Herstart de server.
-3. Zonder deze stap werkt de app wel, maar gaan de Doors-liften niet samen, is Rush/Ambush niet gelijk en bestaan
-   gedeelde waarden voor scripts niet.
+3. Doe je dit niet, dan werken de Doors-liften, Rush/Ambush, gedeelde waarden en de nieuwe badges niet.
+   Daarna: dubbelklik `SERVER_HERSTART.bat` in de server-map op de VPS.
 
 Niet aankomen: `key.pem`, het databestand en `admin_token.txt` blijven op de VPS staan zoals ze zijn.
 
@@ -17,7 +17,7 @@ Niet aankomen: `key.pem`, het databestand en `admin_token.txt` blijven op de VPS
 1. Open **Published games**.
 2. Typ een titel of maker in het zoekvak en klik **Search**.
 3. Klik **Remove** bij elke game die weg moet (voorgoed), of **Hide** om hem alleen uit Discover te halen.
-4. Open **App update** en zet **Latest version** op `3.1` en **Required build** op `3102`.
+4. Open **App update** en zet **Latest version** op `3.1` en **Required build** op `3103`.
    Oudere apps (ook 2.9) komen dan niet meer online en kunnen niets meer publiceren.
 
 ## Stap 3 – Nieuwe app in de GitHub-release
@@ -32,6 +32,8 @@ De map `server` komt nooit op GitHub.
 
 ## Wat er in 3.1 zit
 
+- Twee nieuwe badges: Hotel Escapee (Doors uitspelen) en Obby Climber (stage 25 van Classic Obby).
+- Murder Mystery: geen schaduwen meer in de lucht.
 - Doors-lag opgelost: de Seek-gangen tekenden 139.000-313.000 hoekpunten per beeld, nu ongeveer 49.000; Seek rent iets minder hard.
 - Draaien op de plek is in Doors zichtbaar voor anderen; korter laadscherm; Rush/Ambush alleen met een kast dichtbij.
 - Doors online: iedereen in dezelfde lift gaat tegelijk naar beneden, elke lift krijgt een eigen hotel (je speelt met wie in je lift zat), Rush en Ambush komen voor iedereen tegelijk.
