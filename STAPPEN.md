@@ -1,4 +1,4 @@
-# RoBrew 3.1 (build 3107): wat je moet doen
+# RoBrew 3.2 (build 3200): wat je moet doen
 
 Drie stappen, in deze volgorde.
 
@@ -18,20 +18,20 @@ Niet aankomen: `key.pem`, het databestand en `admin_token.txt` blijven op de VPS
 1. Open **Published games**.
 2. Typ een titel of maker in het zoekvak en klik **Search**.
 3. Klik **Remove** bij elke game die weg moet (voorgoed), of **Hide** om hem alleen uit Discover te halen.
-4. Open **App update** en zet **Latest version** op `3.1` en **Required build** op `3107`.
+4. Open **App update** en zet **Latest version** op `3.2` en **Required build** op `3200`.
    Oudere apps (ook 2.9) komen dan niet meer online en kunnen niets meer publiceren.
 
 ## Stap 3 – Nieuwe app in de GitHub-release
 
-1. Maak een nieuwe release: **Draft a new release**, tag `v3.1`, titel **RoBrew 3.1**.
+1. Maak een nieuwe release: **Draft a new release**, tag `v3.2`, titel **RoBrew 3.2**.
 2. (De oude release 3.0 mag blijven staan of weg.)
 3. Sleep de nieuwe erin vanaf je pc: `C:\Users\memez\goblocks3d\RoBrew.cia` en `RoBrew.3dsx`
-   (dezelfde bestanden staan ook in deze repo in de map `v3.1`).
+   (dezelfde bestanden staan ook in deze repo in de map `v3.2`).
 4. Klik **Publish release**.
 
 De map `server` komt nooit op GitHub.
 
-## Wat er in 3.1 zit
+## Wat er in 3.2 zit
 
 - De server weigert nu zelf elke app onder Required build (het update-scherm was in oude apps te omzeilen). Zet Required build daarom nooit hoger dan de build die in de release staat.
 - Laadscherm: geen witte flits meer.
