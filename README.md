@@ -3,11 +3,11 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **3.8** (build 3800)
+Current version: **3.9** (build 3900)
 
 ## Download
 
-The files are in the folder [`v3.8`](v3.8) and in the latest release.
+The files are in the folder [`v3.9`](v3.9) and in the latest release.
 
 | File | Use it when |
 | --- | --- |
@@ -18,10 +18,17 @@ You need a 3DS with custom firmware (Luma3DS). It also runs in the Azahar emulat
 
 ## Updating
 
-Install the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
+From 3.9 on RoBrew updates itself: **Settings > Updates > Update now**. It downloads the newest build over Wi-Fi, installs it over the old one and starts again. If something goes wrong the version you have keeps working.
+
+On 3.8 or older, install 3.9 once the old way: the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 3.9
+- Updates install from inside the app (Settings > Updates), no QR code or PC needed.
+- Up to 100 friends (was 24).
+- The chat with the newest message moves to the top of the list.
 
 ### 3.8
 - Fixed a crash on real consoles: an explosion that hit 30 or more bricks could crash the 3DS (rockets and bombs).
