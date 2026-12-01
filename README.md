@@ -2,11 +2,11 @@
 
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 
-Current version: **3.7** (build 3700)
+Current version: **3.8** (build 3800)
 
 ## Download
 
-The files are in the folder [`v3.7`](v3.7) and in the latest release.
+The files are in the folder [`v3.8`](v3.8) and in the latest release.
 
 | File | Use it when |
 | --- | --- |
@@ -21,6 +21,15 @@ Install the new `.cia` over the old one, or replace the `.3dsx`. Your account, p
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 3.8
+- Fixed a crash on real consoles: an explosion that hit 30 or more bricks could crash the 3DS (rockets and bombs).
+- Doors: you are safe as soon as you step into a closet; Seek gives you a head start after his cutscene; a fix for sounds going silent after Screech.
+- Natural Disaster Survival: no more pale see-through pieces in the distance, no jumping shadows.
+- Zombie Attack: a leaderboard board on the square with everyone's cash.
+- Printed shirts and patterned trousers now show on the woman, man and neutral bodies.
+- Invites: a friend no longer stays on "Sent" in every next game.
+- Old 3DS and 2DS: smooth edges are always off (four times the pixels) for a higher frame rate.
 
 ### 3.7
 - Zooming into first person no longer jumps: the camera glides into your head and your character fades out, and back again when you zoom out.
