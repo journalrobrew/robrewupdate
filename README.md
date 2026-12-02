@@ -34,6 +34,7 @@ The server refuses versions older than the required build, so an old app has to 
 - Studio: a gun or sword you place has **HitsPlayers**. Switch it on and whoever picks it up can hurt other players.
 - Guns: the Blaster, Rifle, Shotgun, SMG, Sniper, Minigun and Ray Gun have new textured models.
 - Starter characters: pick the man body at sign-up and you start as the bacon (Bacon Hair, Biker Jacket, Dark Green Jeans); pick the woman body and you start as the acorn (Acorn Hair, Denim Jacket, Maroon Jeans). The four clothes are free for everybody.
+- Eight new shirts in the shop: Grey Suit, Black Suit, Fade Hoodie, Red Hoodie, Black Hoodie, Red Dress, Plaid Cardigan, Pink Plaid.
 - Discover: **RoBrew Games** is the first row, **Community** the second.
 - Avatar: the skin tones are gone from the Body tab. They are under Colours.
 - Friends: the Requests tab only lists requests you received, and the list no longer flickers.
