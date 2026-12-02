@@ -3,11 +3,11 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **3.9** (build 3900)
+Current version: **4.1** (build 4100)
 
 ## Download
 
-The files are in the folder [`v3.9`](v3.9) and in the latest release.
+The files are in the folder [`v4.1`](v4.1) and in the latest release.
 
 | File | Use it when |
 | --- | --- |
@@ -20,10 +20,34 @@ You need a 3DS with custom firmware (Luma3DS). It also runs in the Azahar emulat
 
 From 3.9 on RoBrew updates itself: **Settings > Updates > Update now**. It downloads the newest build over Wi-Fi, installs it over the old one and starts again. If something goes wrong the version you have keeps working.
 
-On 3.8 or older, install 3.9 once the old way: the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
+On 3.8 or older, install the newest version once the old way: the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.1
+- Chat: romoji. The keyboard has a third page with 22 emoji for chat, messages and your bio.
+- Zombie Attack: the leaderboard is bigger and has a second page, **All time**, with the best waves of every account.
+- Area 51 has the same leaderboard, up on the sand next to the shaft.
+- Words on boards and signs are sharp and stand straight from every angle.
+- Studio: Parts have a **Shape**: Block, Ball or Cylinder (standing or lying). Scripts set it with `Part.Shape`. A round Part still collides as its box.
+- Studio: a gun or sword you place has **HitsPlayers**. Switch it on and whoever picks it up can hurt other players.
+- Guns: the Blaster, Rifle, Shotgun, SMG, Sniper, Minigun and Ray Gun have new textured models.
+- Starter characters: pick the man body at sign-up and you start as the bacon (Bacon Hair, Biker Jacket, Dark Green Jeans); pick the woman body and you start as the acorn (Acorn Hair, Denim Jacket, Maroon Jeans). The four clothes are free for everybody.
+- Discover: **RoBrew Games** is the first row, **Community** the second.
+- Avatar: the skin tones are gone from the Body tab. They are under Colours.
+- Friends: the Requests tab only lists requests you received, and the list no longer flickers.
+- Discover: a new row, **Newest Games**. Community is sorted by like percentage; visits count a little.
+
+### 4.0
+- Shop: buying no longer fails with "Not enough" right after you earned BrewBux. The game first saves what you earned, then buys. If something still can not be bought, the screen says exactly why.
+- Zombie Attack: what rockets and bombs break is repaired after every third wave.
+- Natural Disaster Survival: the Boost machine is shared by the whole server. A boost during a disaster starts the extra disaster for everybody, and everybody sees how many are stacked.
+- Studio: 39 script templates in five tabs (Part, Server, Replicated, StarterGui, Player). Each one lands in the right place by itself.
+- Studio: ModuleScripts can live in ReplicatedStorage, LocalScripts in StarterPlayerScripts.
+- Scripts: `workspace.CurrentCamera` gave an error and is fixed; a script can now take the camera (`CameraType = Scriptable`).
+- Scripts: `bit32`, `math.pow`, `math.atan2`, `math.log10`, teams, tags, `TweenPosition` / `TweenSize`, `Humanoid.StateChanged` / `Jumping` / `FreeFalling` / `Running`, and many Roblox classes, services and enums that scripts expect to exist.
+- After each game RoBrew writes `perf_log.txt` to `sd:/goblocks3d/`: frames per second and where the time goes. Send it along when you report lag.
 
 ### 3.9
 - Updates install from inside the app (Settings > Updates), no QR code or PC needed.
@@ -71,3 +95,7 @@ The server refuses versions older than the required build, so an old app has to 
 ## For the maintainer
 
 What to do after each update is in [STEPS.md](STEPS.md).
+
+## Credits
+
+The romoji in chat are made from [OpenMoji](https://openmoji.org) artwork, licensed CC BY-SA 4.0, cropped and scaled down.
