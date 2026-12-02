@@ -1,10 +1,10 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 4.1 (build 4100).
+Three steps, in this order. This example is for 4.2 (build 4200).
 
 ## 1. Server on the VPS
 
-Only needed when the update says the server changed (last time: 4.1).
+Only needed when the update says the server changed (last time: 4.2).
 
 1. Make a copy of `goblocks_users.json` in the server folder first (the accounts).
 2. Copy `goblocks_server.py` and `admin_panel.py` from the server zip to the server folder on the VPS, over the old ones.
@@ -17,13 +17,13 @@ The `server` folder never goes on GitHub.
 ## 2. Admin panel
 
 1. Open **App update**.
-2. Set **Latest version** to `4.1`.
+2. Set **Latest version** to `4.2`.
 3. Set **Required build** to `4100` only after step 3 is done. The server refuses every app below it, so never set it higher than the build in the release.
 
 To remove old games: **Published games**, search by title or maker, then **Remove** (for good) or **Hide** (only out of Discover).
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v4.1`, title **RoBrew 4.1**.
-2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v4.1` here).
+1. **Draft a new release**, tag `v4.2`, title **RoBrew 4.2**.
+2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v4.2` here).
 3. **Publish release**.

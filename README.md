@@ -3,11 +3,11 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **4.1** (build 4100)
+Current version: **4.2** (build 4200)
 
 ## Download
 
-The files are in the folder [`v4.1`](v4.1) and in the latest release.
+The files are in the folder [`v4.2`](v4.2) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -24,6 +24,25 @@ On 3.8 or older, install the newest version once the old way: the new `.cia` ove
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.2
+- Clothes: jackets, suits, hoodies and the cardigans have long sleeves now - the arms take the shirt's colour, the hands stay bare.
+- Avatar > Colours: **Reset to Noob** (tap twice) takes everything off, also items an older version gave you. Your items stay in your inventory.
+- Settings: Auto-jump on/off. In-game menu (START) > Settings: Camera speed and Auto-jump.
+- Doors: B is crouch. In other games B opens the chat.
+- Studio Toolbox > Parts: **Ball**, **Cylinder** and **Truss** (players climb it).
+- Studio Explorer > Camera: **CameraMode** (Classic / LockFirstPerson) and **MaxZoomDistance**. Scripts: `Player.CameraMode`, `CameraMaxZoomDistance`.
+- Studio: select a Zombie or Rig for its **Humanoid** settings: MaxHealth, WalkSpeed, Damage and Respawns.
+- Studio: StarterPack > Own gear (Boombox), and the camera goes much further out to build high.
+- Scripts: `Humanoid.JumpPower = 0` stops jumping; `AutoJumpEnabled`; `TrussPart`. Parts a script Destroyed no longer count towards the 300-part limit.
+- Gun spawners stay; only the gun goes, and it comes back after 5 seconds.
+- Zombies in Studio games are the same for every player.
+- RoBrew's own games pay BrewBux in random tens.
+- Game pictures were upside down - fixed. Player counts on Discover update every second; Popular shows the games most people are playing now.
+- News from RoBrew at the top of the feed.
+- Ladders no longer let you climb up through a floor. The neutral body's legs face the right way.
+- Fewer freezes online: the server writes its files less often, and the 3DS sends its messages in one go.
+- Update now downloads over the same encryption as the game server. On a real 3DS the old way most likely did not work, so 3.9 - 4.1 need the QR code once more.
 
 ### 4.1
 - Chat: romoji. The keyboard has a third page with 22 emoji for chat, messages and your bio.
