@@ -3,7 +3,7 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **4.3** (build 4300)
+Current version: **4.3** (build 4301)
 
 ## Download
 
@@ -27,6 +27,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 4.3
 Everything listed under 4.2 below, released as 4.3.
+- Build 4301: the joining screen no longer jumps up again when the game is found.
+- Apps older than the newest version get a notice and a message from RoBrew with how to update (they can still play).
 
 ### 4.2
 - Clothes: jackets, suits, hoodies and the cardigans have long sleeves now - the arms take the shirt's colour, the hands stay bare.
