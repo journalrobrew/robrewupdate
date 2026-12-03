@@ -3,7 +3,7 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **4.3** (build 4304)
+Current version: **4.3** (build 4305)
 
 ## Download
 
@@ -29,6 +29,7 @@ The server refuses versions older than the required build, so an old app has to 
 Everything listed under 4.2 below, released as 4.3.
 - Build 4301: the joining screen no longer jumps up again when the game is found.
 - Apps older than the newest version get a notice and a message from RoBrew with how to update (they can still play).
+- Build 4305: no more stray Trusses (and balls or cylinders) in Doors and other games after playing a place with Trusses.
 - Build 4304: the white Dominus (Dominus Albus) sits straight on the head.
 - Build 4303: the update inside the app works again (it stopped at GitHub's redirect). News stays on top of the feed for a week.
 - Build 4302:
