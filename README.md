@@ -42,6 +42,11 @@ The server refuses versions older than the required build, so an old app has to 
 - News from RoBrew at the top of the feed.
 - Ladders no longer let you climb up through a floor. The neutral body's legs face the right way.
 - Fewer freezes online: the server writes its files less often, and the 3DS sends its messages in one go.
+- Long-sleeved shirts have prints on the sleeves too; on the woman, man and neutral bodies the prints sit on the body itself.
+- Discover: Popular first, then RoBrew Games, then Community. Games with little in them, copies and "free coins" games rank lower.
+- Friend requests no longer disappear when you have many; joining a friend who is in someone else's game works.
+- The RoBrew account can post news from Home; it is pinned at the top of everyone's feed.
+- The Updates page buttons fit on the screen.
 - Update now downloads over the same encryption as the game server. On a real 3DS the old way most likely did not work, so 3.9 - 4.1 need the QR code once more.
 
 ### 4.1
