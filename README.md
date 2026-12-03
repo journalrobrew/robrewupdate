@@ -3,7 +3,7 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **4.3** (build 4302)
+Current version: **4.3** (build 4303)
 
 ## Download
 
@@ -18,9 +18,9 @@ You need a 3DS with custom firmware (Luma3DS). It also runs in the Azahar emulat
 
 ## Updating
 
-From 4.2 on RoBrew updates itself: **Settings > Updates > Update now** (on 4.3 the button says **Install the newest build again**). It downloads the newest build over Wi-Fi, installs it over the old one and starts again. If something goes wrong the version you have keeps working.
+From build 4303 on RoBrew updates itself: **Settings > Updates > Update now** (or **Install the newest build again**). It downloads the newest build over Wi-Fi, installs it over the old one and starts again. If something goes wrong the version you have keeps working.
 
-On 4.1 or older, install the newest version once the old way: the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
+On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: install the newest version once the old way: the new `.cia` over the old one, or replace the `.3dsx`. Your account, places and items stay.
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
@@ -29,6 +29,7 @@ The server refuses versions older than the required build, so an old app has to 
 Everything listed under 4.2 below, released as 4.3.
 - Build 4301: the joining screen no longer jumps up again when the game is found.
 - Apps older than the newest version get a notice and a message from RoBrew with how to update (they can still play).
+- Build 4303: the update inside the app works again (it stopped at GitHub's redirect). News stays on top of the feed for a week.
 - Build 4302:
   - New limited hats: **Dominus Aureus**, **Dominus Albus** and **Spiked Horns**. The **Domino Crown** is back with a new model. A new LIMITED badge in the shop.
   - Zombie Attack and Area 51: every wave pays more cash and BrewBux. Your cash, upgrades and guns are kept on your account when you leave. The ALL TIME board shows the cash of everyone who played.
