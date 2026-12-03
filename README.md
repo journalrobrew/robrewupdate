@@ -3,11 +3,11 @@
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 
-Current version: **4.2** (build 4200)
+Current version: **4.3** (build 4300)
 
 ## Download
 
-The files are in the folder [`v4.2`](v4.2) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.3`](v4.3) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -24,6 +24,9 @@ On 3.8 or older, install the newest version once the old way: the new `.cia` ove
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.3
+Everything listed under 4.2 below, released as 4.3.
 
 ### 4.2
 - Clothes: jackets, suits, hoodies and the cardigans have long sleeves now - the arms take the shirt's colour, the hands stay bare.
