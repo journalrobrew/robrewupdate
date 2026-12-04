@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.5** (build 4502)
+Current version: **4.6** (build 4600)
 
 ## Download
 
-The files are in the folder [`v4.5`](v4.5) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.6`](v4.6) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,13 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.6
+- Build 4600:
+  - Discover: a row shows a game only once, and one name only once (no more rows full of the same "Classic Obby").
+  - The Community row shows the community games again.
+  - After an update in an emulator, the screen says to start RoBrew again yourself (on a 3DS it starts again by itself).
+  - Everything from 4.5 (trading, game search, top-screen pictures, real ragdolls ...).
 
 ### 4.5
 - Build 4502: Discover no longer crashes when there are many community games (and the Community row shows them again).
