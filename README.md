@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.3** (build 4306)
+Current version: **4.4** (build 4400)
 
 ## Download
 
-The files are in the folder [`v4.3`](v4.3) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.4`](v4.4) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -26,9 +26,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ## What is new
 
-### 4.3
-Everything listed under 4.2 below, released as 4.3.
-- Build 4306:
+### 4.4
+- Build 4400 (was build 4306 of 4.3):
   - Studio: Parts may overlap and sit inside each other. Up to **500 Parts** per place (it still runs at 60 fps). New shape: **Cone**. Tap Move, Scale or Rotate again for **fine steps** (0.2 stud, 5 degrees). Insert **StringValue**, **BoolValue** and **BindableEvent**.
   - Studio Toolbox > Items: **Hat giver**, **Shirt giver**, **Pants giver** and a red **Remover** pad. What they give is for that game only, and everyone in the server sees it.
   - Studio UI tab > **Decal**: draw 16 x 16 pixel art and put it on a face of a Part.
@@ -41,6 +40,9 @@ Everything listed under 4.2 below, released as 4.3.
   - New clothes (Skull Jacket, Red Flannel, Lace Top, Striped Top, Maid Outfit, Faded Jeans) and fedoras: three sparkle fedoras (limited), a Domino-style crown fedora, pinstripe fedoras and visors (the red one is free).
   - The white Dominus now has exactly the gold one's shape: it sits on the head like it. In Doors the boombox no longer sits over the flashlight and the key.
   - News from RoBrew no longer drops out of the feed when there are many posts. A nicer intro, and the Info page shows the consoles RoBrew is coming to.
+
+### 4.3
+Everything listed under 4.2 below, released as 4.3.
 - Build 4301: the joining screen no longer jumps up again when the game is found.
 - Apps older than the newest version get a notice and a message from RoBrew with how to update (they can still play).
 - Build 4305: no more stray Trusses (and balls or cylinders) in Doors and other games after playing a place with Trusses.
