@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.5** (build 4500)
+Current version: **4.5** (build 4501)
 
 ## Download
 
@@ -27,6 +27,12 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.5
+- Build 4501:
+  - **Real ragdolls**: when you are slapped or flung (and with `RoBrew.Ragdoll` in scripts) the body goes limp: arms, legs and head swing and flop, you land in a heap and get up from how you lie. Clothes and hats stay on. In Slap Battles you lie a moment longer.
+  - Recording no longer leaves the game slow after you stop it.
+  - The visors (red, blue, green) are rebuilt: no shards, and they sit round the forehead.
+  - The Dominus (white and gold) no longer lets the head show through at the sides and back.
+  - The update inside the app tries again by itself (also via GitHub's other address) and shows a code when it fails.
 - Build 4500:
   - **Trading**: trade avatar items with a friend. Open a friend and tap **Trade**, or **Friends > Trades**, or the middle button > **Trade**. Pick up to 4 of your items and up to 4 of theirs. Your friend gets a request like a friend request and taps Accept or Decline. Then you both see a 5-second countdown (either of you can still cancel) and the items are swapped. The server checks everything again at the end. Free items can not be traded.
   - **Game search**: a Search button in Discover and in every game list.
