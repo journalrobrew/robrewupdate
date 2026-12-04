@@ -2,6 +2,7 @@
 
 RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script them in Lua and play them online with others.
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
+When sharing the QR code make sure its linked to this page
 
 Current version: **4.3** (build 4305)
 
