@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.4** (build 4400)
+Current version: **4.5** (build 4500)
 
 ## Download
 
-The files are in the folder [`v4.4`](v4.4) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.5`](v4.5) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,17 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.5
+- Build 4500:
+  - **Trading**: trade avatar items with a friend. Open a friend and tap **Trade**, or **Friends > Trades**, or the middle button > **Trade**. Pick up to 4 of your items and up to 4 of theirs. Your friend gets a request like a friend request and taps Accept or Decline. Then you both see a 5-second countdown (either of you can still cancel) and the items are swapped. The server checks everything again at the end. Free items can not be traded.
+  - **Game search**: a Search button in Discover and in every game list.
+  - **Top-screen pictures**: in Studio > File, take a **Top picture (photo)** or **Draw top picture** (pixel art, 50 x 30). Games shows it big on the top screen when your game is selected, for everyone.
+  - Studio: **StarterCharacterScripts** (scripts that run in your character, again after every respawn) and a + button on StarterPlayerScripts. A Script that is destroyed stops.
+  - The hotbar has **9 slots**. In Studio games you can carry more than one gun.
+  - **Daily Brew** has its own map: a town square with a fountain and the Daily Brew cafe - the golden chest is on the roof terrace.
+  - Clothes no longer show grey spots or loose triangles, and the sparkle fedoras no longer have odd shards.
+  - Tapping a game far down a long list no longer opens 3DS Community.
 
 ### 4.4
 - Build 4400 (was build 4306 of 4.3):
