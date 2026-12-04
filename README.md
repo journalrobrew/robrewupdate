@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.5** (build 4501)
+Current version: **4.5** (build 4502)
 
 ## Download
 
@@ -27,6 +27,7 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.5
+- Build 4502: Discover no longer crashes when there are many community games (and the Community row shows them again).
 - Build 4501:
   - **Real ragdolls**: when you are slapped or flung (and with `RoBrew.Ragdoll` in scripts) the body goes limp: arms, legs and head swing and flop, you land in a heap and get up from how you lie. Clothes and hats stay on. In Slap Battles you lie a moment longer.
   - Recording no longer leaves the game slow after you stop it.
