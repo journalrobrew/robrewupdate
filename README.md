@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.6** (build 4600)
+Current version: **4.7** (build 4700)
 
 ## Download
 
-The files are in the folder [`v4.6`](v4.6) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.7`](v4.7) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,23 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 4.7
+- Build 4700:
+  - **Trade** is in the middle menu (instead of Avatar).
+  - **Invite +BrewBux**: the middle menu makes your own QR code for this page (blue, with the logo in the middle). When someone installs RoBrew through your code and makes an account, you get BrewBux.
+  - Limited items: a few copies come back every day, and some are out of the shop for a day.
+  - Zombie Attack:
+    - **Headshots**: double damage (sniper and revolver 2.5x), a burst of sparks and a sound. Certain when the middle of the screen is on the head, otherwise a chance that depends on the gun.
+    - Every hit shows its damage, so the guns are easy to tell apart. SMG, minigun, rifle and flamer keep firing while you hold X.
+    - Zombies are easier to hit (a head over a wall counts).
+    - Smarter zombies: they follow your footsteps round corners, walk along walls and take a detour when they are stuck.
+    - Zombie sounds: each zombie on its own time, never the same groan twice in a row, quieter further away and from its side.
+    - The red zombie flashes, beeps faster and really explodes (everyone in the server sees it).
+    - **Build Tool** in the shop ($250): build walls against the zombies (other players see them too).
+    - Guns you bought stay yours; a full hotbar (9) never throws one away.
+    - The leaderboard is solid and its words no longer cover your character.
+  - Badges: new pictures, sharper icons in the player list, "New badge" when you earn one (Builder when you publish a game), and the **medal** for all badges or a top 3 spot on an all-time leaderboard.
 
 ### 4.6
 - Build 4600:
