@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.7** (build 4701)
+Current version: **4.7** (build 4702)
 
 ## Download
 
@@ -27,10 +27,17 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.7
-- Build 4701: invites pay 15000 BrewBux, new players can type who invited them, and the invite screen asks for a clear photo to share.
+- Build 4702:
+  - Big green bar at the top for the big moments (publishing, saving, buying, big BrewBux rewards, trades, gifts) and a red one when something goes wrong or is removed.
+  - A message from a friend slides in on the top screen with their picture.
+  - Everyone's own colours (Colours page) now show for the other players: no more yellow skin for everyone.
+  - The visors fit the Woman, Man and Neutral heads.
+  - Invites pay 5000 BrewBux; a nicer Invite button.
+  - Zombie Attack: every gun has its own kick and camera shake, some bullets miss (more with the SMG and minigun), headshots can kill at once (INSTA KILL), good hits splat, the red zombie fizzes before it blows up, far-away zombies hurry and come to you, and the BrewBux per wave climb into the thousands after wave 10.
+- Build 4701: invites pay a reward, new players can type who invited them, and the invite screen asks for a clear photo to share.
 - Build 4700:
   - **Trade** is in the middle menu (instead of Avatar).
-  - **Invite friends: +15000 BrewBux**: the middle menu > **Invite** makes your own QR code (blue, with the logo in the middle). Take a clear photo of it and share it everywhere. For every new player who installs RoBrew with your code, or types your name under **Who invited you?** (Invite page, in their first week), you get 15000 BrewBux.
+  - **Invite friends: +5000 BrewBux**: the middle menu > **Invite** makes your own QR code (blue, with the logo in the middle). Take a clear photo of it and share it everywhere. For every new player who installs RoBrew with your code, or types your name under **Who invited you?** (Invite page, in their first week), you get 5000 BrewBux.
   - Limited items: a few copies come back every day, and some are out of the shop for a day.
   - Zombie Attack:
     - **Headshots**: double damage (sniper and revolver 2.5x), a burst of sparks and a sound. Certain when the middle of the screen is on the head, otherwise a chance that depends on the gun.
