@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.7** (build 4703)
+Current version: **4.8** (build 4800)
 
 ## Download
 
-The files are in the folder [`v4.7`](v4.7) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v4.8`](v4.8) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -26,8 +26,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ## What is new
 
-### 4.7
-- Build 4703:
+### 4.8 (build 4800)
+Everything since 4.7 build 4702:
   - **Profile** is a new hub: **Customize** (your look, Wii U music), **Shop** (two-line names, RESTOCK chips, sort button) and **My Profile** (banner, join date, User ID, badges, statistics). New hats and limiteds, three limiteds restock every day.
   - RoBrew updates itself: when a new build is out it starts the update in the menus (B: not now; switch it off in Settings > Updates).
   - **Drop your gear**: the Drop button throws the gear you hold on the ground; walk into it to pick it up again.
@@ -40,8 +40,10 @@ The server refuses versions older than the required build, so an old app has to 
   - Zombie Attack:
     - New green HUD (WAVE, Enemies Left, Waves Until Boss, Time Left), levels from your kills with Level/Kills in the player list, Quicksand font.
     - Guns unlock with your level and you receive them for free in the shop (a dropped gun has to be picked up again).
-    - Every wave has a time limit. When you go down you wait in the waiting room until the wave is over; when everyone is down the wave starts again.
+    - Every wave has a time limit. When you go down you wait in the waiting room (with its own spawn and leaderboard) until the wave is over; when everyone is down the wave starts again.
+    - A smaller wave bar and a cleaner player list (Player / Level / Kills).
     - More zombies, tough ones, better boomer explosions, hit-marker sound, BrewBux milestones.
+### 4.7
 - Build 4702:
   - Big green bar at the top for the big moments (publishing, saving, buying, big BrewBux rewards, trades, gifts) and a red one when something goes wrong or is removed.
   - A message from a friend slides in on the top screen with their picture.
