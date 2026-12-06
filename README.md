@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4800)
+Current version: **4.8** (build 4801)
 
 ## Download
 
@@ -26,8 +26,14 @@ The server refuses versions older than the required build, so an old app has to 
 
 ## What is new
 
-### 4.8 (build 4800)
-Everything since 4.7 build 4702:
+### 4.8
+- Build 4801:
+  - Smoother online play: the game no longer stalls on a burst of messages (players stopped and jumped).
+  - Zombie Attack: your cash and level sit next to the time under the wave bar; the hit marker sound plays on every zombie hit.
+  - The chat stays its normal size while you type (a long message takes two rows).
+  - Limiteds: about three times as many copies, and a sold-out limited gets copies back the next day. The LIMITED U badge shows in Customize too.
+  - A clearer invite screen: the RoBrew logo, "Scan to download" and the three FBI steps.
+- Build 4800 (everything since 4.7 build 4702):
   - **Profile** is a new hub: **Customize** (your look, Wii U music), **Shop** (two-line names, RESTOCK chips, sort button) and **My Profile** (banner, join date, User ID, badges, statistics). New hats and limiteds, three limiteds restock every day.
   - RoBrew updates itself: when a new build is out it starts the update in the menus (B: not now; switch it off in Settings > Updates).
   - **Drop your gear**: the Drop button throws the gear you hold on the ground; walk into it to pick it up again.

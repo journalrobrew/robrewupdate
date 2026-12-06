@@ -1,10 +1,10 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 4.8 (build 4800).
+Three steps, in this order. This example is for 4.8 (build 4801).
 
 ## 1. Server on the VPS
 
-Only needed when the update says the server changed (last time: 4.8 build 4800 - 1500 Parts, 96 owned items, daily restock, Zombie levels and kills, trading in a game; 4702: own colours for everyone, invites pay 5000 BrewBux; 4701/4700 brought invites, badges, the medal and limited restock; run `OPEN_INVITE_PORT.bat` once as administrator for the invite QR codes).
+Only needed when the update says the server changed (last time: 4.8 build 4801 - more limited copies and daily refills for sold-out limiteds; 4800: 1500 Parts, 96 owned items, daily restock, Zombie levels and kills, trading in a game; 4702: own colours for everyone, invites pay 5000 BrewBux; 4701/4700 brought invites, badges, the medal and limited restock; run `OPEN_INVITE_PORT.bat` once as administrator for the invite QR codes).
 
 1. Make a copy of `goblocks_users.json` in the server folder first (the accounts).
 2. Copy `goblocks_server.py` and `admin_panel.py` from the server zip to the server folder on the VPS, over the old ones.
@@ -17,13 +17,13 @@ The `server` folder never goes on GitHub.
 ## 2. Admin panel
 
 1. Open **App update**.
-2. Set **Latest version** to `4.8`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4800 by itself).
+2. Set **Latest version** to `4.8`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4801 by itself).
 3. Set **Required build** to `4100` only after step 3 is done. The server refuses every app below it, so never set it higher than the build in the release.
 
 To remove old games: **Published games**, search by title or maker, then **Remove** (for good) or **Hide** (only out of Discover).
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v4.8`, title **RoBrew 4.8 (build 4800)**.
+1. **Draft a new release**, tag `v4.8`, title **RoBrew 4.8 (build 4801)**.
 2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v4.8` here).
 3. **Publish release**.
