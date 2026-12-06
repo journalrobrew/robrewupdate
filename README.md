@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4801)
+Current version: **4.8** (build 4802)
 
 ## Download
 
@@ -27,6 +27,10 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4802:
+  - Online play: fixes for lag and players jumping around. The server no longer pauses everybody when it saves, and positions reach every 3DS in fewer, steadier packets (needs the server of this build).
+  - Zombie Attack with friends: in big waves the last zombies no longer fall over and come back for everybody but the host.
+  - Your own position is sent at an even ten times a second.
 - Build 4801:
   - Smoother online play: the game no longer stalls on a burst of messages (players stopped and jumped).
   - Zombie Attack: your cash and level sit next to the time under the wave bar; the hit marker sound plays on every zombie hit.
