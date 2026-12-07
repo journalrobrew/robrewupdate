@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4808)
+Current version: **4.8** (build 4809)
 
 ## Download
 
@@ -27,6 +27,9 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4809:
+  - Menus move like on a phone: the page you leave slides out while the new one slides in (no more blank flash). The same for Marketplace <> Customize, the tabs and the small pills: the old items go out one side, the new ones come in from the other.
+  - 14 new items in the shop: nine hairs (Headband Hair, Brown Spiky Hair, Silver Streak Hair, Blue Spiky Hair, Pink Braids, Messy Blond Hair, Mint Long Hair, Black Spiky Hair, Pink Long Hair) and five for your back (Angel Wings, Feather Wings, White Fox Tail, Fluffy Tail, Star Guitar). They need server 4811.
 - Build 4808:
   - Area 51: you can no longer walk off the edge of the map. It shows the same wave display as Zombie Attack, without the level.
   - Studio: a Part that is in a Model takes the whole Model along when you move it, and Duplicate copies the whole Model.
