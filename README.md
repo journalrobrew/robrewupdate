@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.0** (build 5003)
+Current version: **5.0** (build 5004)
 
 ## Download
 
@@ -28,6 +28,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.0
 
+- Build 5004:
+  - The hall of cubes behind your avatar now really shows in Modern RoBrew (Avatar, Customize and the Shop). It was tied to a theme nobody could pick. Classic 2017 keeps the room.
 - Build 5003:
   - The start-up jingle is gone; the quiet menu track plays from the first picture of the intro.
 - Build 5002:
