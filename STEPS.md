@@ -1,6 +1,6 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 5.0 (build 5001).
+Three steps, in this order. This example is for 5.0 (build 5002).
 
 ## 1. Server on the VPS
 
@@ -24,6 +24,6 @@ To remove old games: **Published games**, search by title or maker, then **Remov
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v5.0`, title **RoBrew 5.0 (build 5001)**.
+1. **Draft a new release**, tag `v5.0`, title **RoBrew 5.0 (build 5002)**.
 2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v5.0` here).
 3. **Publish release**.
