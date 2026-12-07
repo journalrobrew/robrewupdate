@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4814)
+Current version: **4.8** (build 4815)
 
 ## Download
 
@@ -27,6 +27,8 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4815:
+  - Modern theme: the hall behind your avatar now has real light - a lamp above the middle, cubes with rounded edges that catch the light, walls that darken towards the floor, and soft shadows on the floor round every cube and under your avatar.
 - Build 4814:
   - Modern theme: the hall behind your avatar is redone - smooth dark grey-blue cubes with a light top, small cubes before and on the big ones, and a passage that fades into black.
 - Build 4813:
