@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.0** (build 5002)
+Current version: **5.0** (build 5003)
 
 ## Download
 
@@ -28,6 +28,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.0
 
+- Build 5003:
+  - The start-up jingle is gone; the quiet menu track plays from the first picture of the intro.
 - Build 5002:
   - The page slides are whole now: the header of the Shop and of Customize (and the RESTOCK badge) used to stand still at once while the rest slid, which looked like a flash. The copy for the slide no longer holds the game up.
   - A start-up jingle of RoBrew's own, a note for every letter of the intro; after it a quiet menu track plays on every menu page (the Shop and Customize keep their own).
