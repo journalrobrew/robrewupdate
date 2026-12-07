@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4811)
+Current version: **4.8** (build 4812)
 
 ## Download
 
@@ -27,6 +27,8 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4812:
+  - RoBrew Studio: tap a Model in the Explorer and you hold the whole Model - Move moves all of its Parts, Duplicate copies all of it.
 - Build 4811:
   - The download is about 9 MB smaller (58 MB instead of 67 MB). Music and sounds are packed without loss: they sound exactly the same.
 - Build 4810:
