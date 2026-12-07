@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.0** (build 5000)
+Current version: **5.0** (build 5001)
 
 ## Download
 
@@ -28,6 +28,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.0
 
+- Build 5001:
+  - The Invite page in the in-game menu no longer shows the reward on the top screen (the screen a friend looks at); it is on the touch screen only.
 - Build 5000:
   - Nobody has to update any more: nothing downloads by itself. When there is a newer RoBrew, a banner says so every few minutes; Settings > Updates installs it when you want (older apps hear it from the server every five minutes).
   - Invite: 50,000 BrewBux for every new player you bring (was 5,000). Your QR code is now also in the in-game menu (the icon in the corner > Invite): it opens on the top screen, next to the list.
