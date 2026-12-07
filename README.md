@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4806)
+Current version: **4.8** (build 4807)
 
 ## Download
 
@@ -27,6 +27,11 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4807:
+  - Zombie Attack: levels go up about twice as fast; more to spend cash on - Health up to level 10, a new Damage upgrade and a Heal you can buy any time. Cash and level look like the rest of the wave display.
+  - Pages now slide in like on a phone instead of fading; the tab line and pills slide to what you pick. Marketplace and Customize share the same top bar.
+  - In-game menu: rows no longer overlap and setting names are no longer cut off.
+  - New pants: Maid Skirt (goes with the Maid Outfit).
 - Build 4806 (needs the server of this build for the lag fix):
   - The big online lag fix: players and zombies no longer run seconds behind. A 3DS that could not keep up (a full game, Zombie Attack, weak wifi) kept working through old positions and fell further and further behind; now it always gets where everybody is right now.
   - Fixed a freeze: one broken position from another player could freeze the game for everybody in that server.
