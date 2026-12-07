@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4807)
+Current version: **4.8** (build 4808)
 
 ## Download
 
@@ -27,6 +27,13 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4808:
+  - Area 51: you can no longer walk off the edge of the map. It shows the same wave display as Zombie Attack, without the level.
+  - Studio: a Part that is in a Model takes the whole Model along when you move it, and Duplicate copies the whole Model.
+  - Studio: fixed the shadows that stretched and jumped next to a Part once it had a decal.
+  - Three new shirts: Golden Suit, Cyan Hoodie, Blossom Top.
+  - Modern theme: your avatar stands in a dark hall of blocks (real 3D) in Customize and the Marketplace.
+  - A small 3DS icon next to names on profiles and in the in-game People list. The website robrew.org is in About.
 - Build 4807:
   - Zombie Attack: levels go up about twice as fast; more to spend cash on - Health up to level 10, a new Damage upgrade and a Heal you can buy any time. Cash and level look like the rest of the wave display.
   - Pages now slide in like on a phone instead of fading; the tab line and pills slide to what you pick. Marketplace and Customize share the same top bar.
