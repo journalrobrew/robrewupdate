@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **4.8** (build 4812)
+Current version: **4.8** (build 4813)
 
 ## Download
 
@@ -27,6 +27,8 @@ The server refuses versions older than the required build, so an old app has to 
 ## What is new
 
 ### 4.8
+- Build 4813:
+  - Shop > Clothing: the clothes made from templates were missing from the shop. They are there now: Skull Jacket, Red Flannel, Lace Top, Striped Top, Maid Outfit, Golden Suit, Cyan Hoodie, Blossom Top, Faded Jeans and Maid Skirt (needs server 4815).
 - Build 4812:
   - RoBrew Studio: tap a Model in the Explorer and you hold the whole Model - Move moves all of its Parts, Duplicate copies all of it.
 - Build 4811:
