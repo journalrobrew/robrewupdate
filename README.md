@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.0** (build 5004)
+Current version: **5.1** (build 5100)
 
 ## Download
 
-The files are in the folder [`v5.0`](v5.0) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.1`](v5.1) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,18 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.1
+
+- Build 5100 (needs the new server, `robrew_server_5100.zip`, for the console marks and the new prices):
+  - RoBrew Studio: a whole Model can be moved, turned, copied and deleted. Tap its row in the Explorer (or select one of its Parts twice) and all its Parts are taken; they move along on screen while you move it. One Part of a Model selected by itself is that Part only - Duplicate copies just that Part.
+  - RoBrew Studio: a selection box. Double tap the look pad and drag on the second tap: every Part inside the blue box is selected, and Move, Rotate, Duplicate and Delete take them all.
+  - RoBrew Studio: the Baseplate can be deleted. Select the ground twice in a row (or pick Baseplate in the Explorer) and press Delete.
+  - The three spiky hairs (Brown, Blue, Black) sit higher: the fringe no longer hangs over the eyes.
+  - The Sparkle Time Fedoras (gold, red, purple) were back to front; they face forward now.
+  - Shop: the newer clothes (Skull Jacket, Red Flannel, Lace Top, Striped Top, Maid Outfit, Golden Suit, Cyan Hoodie, Blossom Top, Faded Jeans, Maid Skirt) show in 3D in the grid and cost more; the old pixel patterns (Gold, Galaxy, Tuxedo, Rainbow, Lava, Pizza) are cheap now. Diamond, Camo and Plaid are no longer sold (who has one keeps it).
+  - Chats: the top screen shows when a friend's last message came ("5 min ago"), and the time between messages after a pause.
+  - A small 3DS and / or Wii mark by a player's name (profile, chat, the player list in a game) shows which consoles the account plays on.
 
 ### 5.0
 
