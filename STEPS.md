@@ -1,6 +1,6 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 5.1 (build 5100). **5.1 needs the new server (robrew_server_5100.zip) on the VPS first.**
+Three steps, in this order. This example is for 5.2 (build 5200). **5.1 needs the new server (robrew_server_5200.zip) on the VPS first.**
 
 ## 1. Server on the VPS
 
@@ -17,13 +17,13 @@ The `server` folder never goes on GitHub.
 ## 2. Admin panel
 
 1. Open **App update**.
-2. Set **Latest version** to `5.1`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4816 by itself).
+2. Set **Latest version** to `5.2`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4816 by itself).
 3. Set **Required build** to `4100` only after step 3 is done. The server refuses every app below it, so never set it higher than the build in the release.
 
 To remove old games: **Published games**, search by title or maker, then **Remove** (for good) or **Hide** (only out of Discover).
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v5.1`, title **RoBrew 5.1 (build 5100)**.
-2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v5.1` here).
+1. **Draft a new release**, tag `v5.2`, title **RoBrew 5.2 (build 5200)**.
+2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v5.2` here).
 3. **Publish release**.

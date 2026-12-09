@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.1** (build 5100)
+Current version: **5.2** (build 5200)
 
 ## Download
 
-The files are in the folder [`v5.1`](v5.1) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.2`](v5.2) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,11 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.2
+
+- Build 5200:
+  - Games with many sounds (Doors and others) run smoothly again. Since 4.8 the short sounds were stored packed and had to be unpacked every time one played, which cost frames on a real 3DS. They are stored unpacked again; the download is about 1.8 MB bigger for it.
 
 ### 5.1
 
