@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.2** (build 5200)
+Current version: **5.3** (build 5300)
 
 ## Download
 
-The files are in the folder [`v5.2`](v5.2) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.3`](v5.3) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,23 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.3
+
+- Build 5300 (RemoteEvents between devices and the exact shared clock need the new server, `robrew_server_5300.zip`; shared Values work on the old one too):
+  - Scripts: networking. Every device in a game still runs every script itself, but these are now shared:
+    - `IntValue`, `NumberValue`, `StringValue` and `BoolValue` objects straight in Workspace or ReplicatedStorage (or in Folders there) are the same on every device. Set `.Value` on one device and `.Changed` fires on all; somebody who joins later gets the current values. They are found by Name (1-20 letters, digits, `_ . -`), a text is 63 characters at most.
+    - `RemoteEvent:FireAllClients(...)` reaches every device and `RemoteEvent:FireClient(player, ...)` one player. Numbers, strings, booleans, Vector3, Color3, Players and small tables go along (480 characters at most). `FireServer` stays on the device itself, as before.
+    - `workspace:GetServerTimeNow()` / `RoBrew.GetServerTime()` is one clock for everybody: set `EndsAt.Value = workspace:GetServerTimeNow() + 60` on the host and every device counts down to the same moment.
+    - `player.Chatted:Connect(function(message) ... end)` works for everybody in the game, and `RoBrew.Chatted:Connect(function(player, message) ... end)` hears all of it.
+    - `RoBrew.GetPlayerPosition(player)`, `RoBrew.GetNearestPlayer(position, maxDistance)` and `player:DistanceFromCharacter(position)` tell where the others are.
+    - Things that must happen once - a round loop, picking a seeker - go inside `if RoBrew.IsHost() then ... end`: one device in the game is the host. `RoBrew.GetServerSeed()` is one number per server, so `Random.new(RoBrew.GetServerSeed())` gives the same random numbers on every device.
+    - Two new templates in RoBrew Studio (Script > Templates > Server) show it: **TagGame** and **SharedMatch**.
+  - Games: your own published game no longer shows twice in the list (once as yours, once from the server), and the same game under two spellings is one row.
+  - Games: the bar on the top screen of a game's page (icon, name, maker) could be half missing over the turning world. Fixed; the same for the pages of the in-game menu.
+  - Games: a community game built on the empty baseplate that has no top picture shows its icon on the top screen instead of an empty grey baseplate, and a new top picture (Studio > File > Top picture) shows without restarting.
+  - RoBrew Studio: button shortcuts. Hold START and press X to duplicate, Y to delete, A to save, B for fine steps.
+  - Emulators: the in-game menu's Help page shows a keyboard layout to set in the emulator (W A S D to walk and so on). RoBrew cannot read the keyboard itself - the emulator decides which key is which 3DS button.
 
 ### 5.2
 
