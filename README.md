@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.3** (build 5300)
+Current version: **5.4** (build 5400)
 
 ## Download
 
-The files are in the folder [`v5.3`](v5.3) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.4`](v5.4) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,21 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.4
+
+- Build 5400 (Groups, the new Discover ranking and the BrewBux limit for own games need the new server, `robrew_server_5400.zip`; everything else works on the old one too):
+  - Groups: Friends > Groups. Make a group (5,000 BrewBux, 2 per account), join it or ask to join a private one, a group wall, roles and ranks, a group picture, and your groups on your profile.
+  - Discover: games are ranked by likes, playtime and players coming back the next day. Old games nobody plays move back, and a new, well-built game gets a chance even without visits. RoBrew's own games keep their place.
+  - Discover: games that live on your SD card (in `goblocks3d/dlc/`) show up first under RoBrew Games and play straight from the card. There is no DLC download.
+  - RoBrew Studio: Parts turn on every axis (Properties > Orientation X, Y, Z): slopes you can walk up, tilted walls, scripts read and set `Orientation` and the full `CFrame`.
+  - RoBrew Studio: 2,500 Parts per place, Parts up to 512 studs, and a 512 x 512 Baseplate.
+  - RoBrew Studio: playing your own test game is private; turn on "Friends can join" in Workspace if friends may join.
+  - Scripts: nicer game UI - `UIGradient`, RoBrew icons in `ImageLabel` (`"icon:NAME"`), `SurfaceGui` and `BillboardGui`, a real `ScrollingFrame`, and the GUI only redraws what changed (more fps).
+  - Scripts: `RoBrew.GiveBrewBux`, `SetCoinValue`, `SetBrewBuxLimit` and `GetBrewBuxLeft` for coins in your own game (300 BrewBux an hour per player by default).
+  - Settings in a game: "Look with" L / R or A B X Y (for an old 3DS without the C-stick).
+  - In-game menu > People: a Trade button next to every player.
+  - Recording: no more lag while you record, and RoBrew no longer freezes when a recording stops.
 
 ### 5.3
 
