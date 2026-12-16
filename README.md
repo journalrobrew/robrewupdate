@@ -35,6 +35,7 @@ The server refuses versions older than the required build, so an old app has to 
   - Scripts: `SurfaceGui` frames are drawn in the world (a character in front of a board covers it), map music starts at the beginning, saves are written to the SD card sooner.
   - Map models on the SD card: parts of a model (like a character) can be animated by a script, more vertices per map.
   - Discover: tapping a game always opens that game (it could open a different one).
+  - RoBrew's own games that are not inside the app (like Bee Swarm) are fetched from the RoBrew server the first time you play or join them.
   - Many smaller fixes and more fps.
 
 ### 5.4
