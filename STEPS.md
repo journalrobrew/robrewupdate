@@ -1,6 +1,6 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 5.4 (build 5400). **5.4 needs the new server (robrew_server_5400.zip) on the VPS first** (Groups, the new Discover ranking, the BrewBux limit for own games).
+Three steps, in this order. This example is for 5.5 (build 5500). **5.5 needs the new server (robrew_server_5500.zip) on the VPS first** (quick join for SD-card games, newest version 5.5).
 
 ## 1. Server on the VPS
 
@@ -17,13 +17,13 @@ The `server` folder never goes on GitHub.
 ## 2. Admin panel
 
 1. Open **App update**.
-2. Set **Latest version** to `5.4`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4816 by itself).
+2. Set **Latest version** to `5.5`. Apps are told to update by themselves: from build 4303 in Settings > Updates, older ones with the QR code (the server knows about build 4816 by itself).
 3. Set **Required build** to `4100` only after step 3 is done. The server refuses every app below it, so never set it higher than the build in the release.
 
 To remove old games: **Published games**, search by title or maker, then **Remove** (for good) or **Hide** (only out of Discover).
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v5.4`, title **RoBrew 5.4 (build 5400)**.
-2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the `goblocks3d` folder on the PC (the same files are in the folder `v5.4` here).
+1. **Draft a new release**, tag `v5.5`, title **RoBrew 5.5 (build 5500)**.
+2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the folder `v5.5` here (not the ones in the `goblocks3d` folder on the PC: those hold the private SD-card game).
 3. **Publish release**.

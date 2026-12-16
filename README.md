@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.4** (build 5400)
+Current version: **5.5** (build 5500)
 
 ## Download
 
-The files are in the folder [`v5.4`](v5.4) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.5`](v5.5) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,16 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.5
+
+- Build 5500 (needs the new server, `robrew_server_5500.zip`, for faster joining of RoBrew's own SD-card games):
+  - The middle button's menu has **Groups** where Shop was (the Shop is still under Avatar).
+  - Joining a game is faster: scripts start quicker and spread their setting up over a few frames, so the screen no longer hangs.
+  - Discover: games on your SD card have their own icon and top picture.
+  - Scripts: `SurfaceGui` frames are drawn in the world (a character in front of a board covers it), map music starts at the beginning, saves are written to the SD card sooner.
+  - Map models on the SD card: parts of a model (like a character) can be animated by a script, more vertices per map.
+  - Many smaller fixes and more fps.
 
 ### 5.4
 
