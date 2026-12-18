@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5600)
+Current version: **5.6** (build 5601)
 
 ## Download
 
@@ -28,6 +28,18 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5601 (needs the new server, `robrew_server_5600.zip` of 18 Dec):
+  - **Groups, bigger**: the list loads more as you scroll; search a name, a word or a **#tag**; tags under every group.
+  - A group's page: tags, Edit next to About, the group's linked **games** (Play), and a longer wall (25 posts, then "Load older posts").
+  - Every post and member has a **profile picture** (headshot) and a coloured role badge, so you see who is who.
+  - **Roles of your own**: add up to 4 extra roles with your own names (Builder, VIP ...), rename every role, rank people up and down.
+  - Manage: about, shout, tags, colour, private, "only staff post on the wall", picture, roles, link or unlink your published games.
+  - The top screen shows the group: its banner, the staff, the roles and how many people have them, the shout.
+  - On someone's profile: tap their head to see their profile picture big.
+  - The official **RoBrew official** group.
+  - The server limits how fast you can make, post and save things (no more automated group wall spam).
+  - Area 51 has its own look (no Zombie Attack plate) and you start up on the sand next to the hole.
+  - The Dominus hats sit all the way round the head on every body.
 - Build 5600 (needs the new server, `robrew_server_5600.zip`):
   - **Animation Editor** in Studio (Avatar > Animate): pose the arms, legs and body on a timeline with keyframes, up to 8 animations per game. Play them from a script (`Humanoid:LoadAnimation(anim):Play()`, the AnimationId is the animation's name), with `/e <name>` in the chat, or on a Rig (Properties > Emote). Other players in the server see them too.
   - **Hide name tags**: Studio > Workspace > Show names, or `Humanoid.DisplayDistanceType = None` in a script.
