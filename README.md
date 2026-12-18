@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.5** (build 5500)
+Current version: **5.6** (build 5600)
 
 ## Download
 
-The files are in the folder [`v5.5`](v5.5) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.6`](v5.6) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,19 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.6
+
+- Build 5600 (needs the new server, `robrew_server_5600.zip`):
+  - **Animation Editor** in Studio (Avatar > Animate): pose the arms, legs and body on a timeline with keyframes, up to 8 animations per game. Play them from a script (`Humanoid:LoadAnimation(anim):Play()`, the AnimationId is the animation's name), with `/e <name>` in the chat, or on a Rig (Properties > Emote). Other players in the server see them too.
+  - **Hide name tags**: Studio > Workspace > Show names, or `Humanoid.DisplayDistanceType = None` in a script.
+  - Parts that scripts clone or take out of ServerStorage keep their texture (Wood, Brick ...).
+  - Players who join a community game get the whole game (they could get a smaller copy after the host's scripts had changed it).
+  - Bee Swarm: visits and likes on its page, apps that are too old are asked to update instead of getting an empty world.
+  - After a dropped connection you go back into the same game server by yourself.
+  - Avatar: the Neutral body's legs stand under the body, the Crown sits on the head, the Bighead is smooth.
+  - Moderation on the server: bad words in chat are hidden and spammers muted; names with bad words are refused.
+  - Scripts may be 60,000 letters per world, the Wii's About page shows 3DS and Wii.
 
 ### 5.5
 
