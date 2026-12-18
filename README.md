@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5601)
+Current version: **5.6** (build 5602)
 
 ## Download
 
@@ -28,6 +28,11 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5602 (same server as 5601):
+  - The Wii version is a **beta**: the intro says so, and every start reminds you that bugs can happen and to update when a new version is out.
+  - Wii: no text on the TV while RoBrew starts, straight to the intro.
+  - Wii: the trade window opens in a game (the Trade button showed nothing).
+  - GAME OVER is no longer covered by the player list.
 - Build 5601 (needs the new server, `robrew_server_5600.zip` of 18 Dec):
   - **Groups, bigger**: the list loads more as you scroll; search a name, a word or a **#tag**; tags under every group.
   - A group's page: tags, Edit next to About, the group's linked **games** (Play), and a longer wall (25 posts, then "Load older posts").

@@ -1,6 +1,6 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 5.6 (build 5601). **5601 needs the new server (robrew_server_5600.zip of 18 Dec) on the VPS first** (the new Groups, the RoBrew official group, limits on making and posting, newest build 5601).
+Three steps, in this order. This example is for 5.6 (build 5602). **5601/5602 need the new server (robrew_server_5600.zip of 18 Dec) on the VPS first** (the new Groups, the RoBrew official group, limits on making and posting, newest build 5602).
 
 ## 1. Server on the VPS
 
@@ -24,6 +24,6 @@ To remove old games: **Published games**, search by title or maker, then **Remov
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v5.6`, title **RoBrew 5.6 (build 5601)**.
+1. **Draft a new release**, tag `v5.6`, title **RoBrew 5.6 (build 5602)**.
 2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the folder `v5.6` here (not the ones in the `goblocks3d` folder on the PC: those hold the private SD-card game).
 3. **Publish release**.
