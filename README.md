@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5604)
+Current version: **5.6** (build 5605)
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5605: **Shadows** can be switched off (in a game: menu > Settings > Shadows) and are lighter; players near you keep their full look from much further away (they turned into plain blocks a few steps off).
 - Build 5604: Settings > Updates now shows a new build of the same version ("A new update is out!", button **Update now**). On older builds that page says "This is the newest (5.6)" - press **Install again** there to get the newest build.
 - Build 5603 (same server as 5601):
   - **Area 51**: a new look at the top (wave, killers left, a time bar and your kills) and **no cash**: upgrades and guns open at a number of kills in that game and are then free - you choose when. A heal comes back every 5 kills.
