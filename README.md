@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5605)
+Current version: **5.6** (build 5606)
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5606: a world going up to the server no longer stalls the connection on a slow line (players far from the server were dropped again and again).
 - Build 5605: **Shadows** can be switched off (in a game: menu > Settings > Shadows) and are lighter; players near you keep their full look from much further away (they turned into plain blocks a few steps off).
 - Build 5604: Settings > Updates now shows a new build of the same version ("A new update is out!", button **Update now**). On older builds that page says "This is the newest (5.6)" - press **Install again** there to get the newest build.
 - Build 5603 (same server as 5601):
