@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5611)
+Current version: **5.6** (build 5612)
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5612: a script can hide your character (Transparency on its parts), and the app sees new builds by itself.
 - Build 5611: 35 hats and hairs fit the head better (Top Hat, Red Cap brim, Cowboy Hat, Bunny Ears band, Spiky Hair, Dominus, Valk Helm and more).
 - Build 5610: the menu music is back (5609 had taken it out by mistake).
 - Build 5606: a world going up to the server no longer stalls the connection on a slow line (players far from the server were dropped again and again).
