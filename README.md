@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5616)
+Current version: **5.6** (build 5617)
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Build 5617: a new start-up intro: under water, with rolling waves, rising bubbles and white letters.
 - Build 5616: no more slowdown after leaving Doors when memory is tight.
 - Build 5615: after leaving a game the menu shows the page of that same game (not another one).
 - Build 5614: the Neutral body is no longer back to front (body, arms and legs), Leave no longer opens the same game again, the profile shows clearly on which consoles somebody plays (3DS + Wii).
