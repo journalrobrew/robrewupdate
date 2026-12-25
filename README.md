@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5700)
+Current version: **5.7** (build 5701). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,10 +28,16 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5701:
+  - **Forgot your password?** Set a secret question (your pet's name, your favorite food ...) in Settings. On the log-in page "Forgot Password" asks it and lets you pick a new password.
+  - No more being logged out by itself: when the server cannot be reached at the start RoBrew keeps trying, and every console keeps its own log-in (logging in on the Wii signed the 3DS out).
+  - Games with very many Parts: Parts that a script clones or makes are drawn again (they stayed invisible).
+  - Shadows no longer hang in the sky in some games.
+  - The Pinstripe Fedora is no longer back to front.
 - Build 5700:
   - **A new 3DS Community**: a village by the sea, with a square and fountain, a stage, a cafe, houses with a roof walk, a beach and a pier, a lighthouse you can climb, a windmill, a football field, a playground and a tree house.
   - Play and Join always start the game you picked. The rows on Discover are sorted again all the time, and a tap or A could start the game that had just moved into that place.
-  - Players with this version get a server with the new Zombie Attack maps and the new 3DS Community, not one from an older version (needs the server file of 25 December).
+  - Players with this version get a server with the new Zombie Attack maps and the new 3DS Community, not one from an older version (needs the new server file).
   - Wii: a crash when you get hurt (the rumble) is fixed.
 
 ### 5.6
