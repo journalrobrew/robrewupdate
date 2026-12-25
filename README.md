@@ -4,11 +4,11 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.6** (build 5624)
+Current version: **5.7** (build 5700)
 
 ## Download
 
-The files are in the folder [`v5.6`](v5.6) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
+The files are in the folder [`v5.7`](v5.7) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
 
 | File | Use it when |
 | --- | --- |
@@ -25,6 +25,14 @@ On 4.2, or 4.3 up to build 4302, the update inside the app cannot reach GitHub: 
 The server refuses versions older than the required build, so an old app has to update before it can go online.
 
 ## What is new
+
+### 5.7
+
+- Build 5700:
+  - **A new 3DS Community**: a village by the sea, with a square and fountain, a stage, a cafe, houses with a roof walk, a beach and a pier, a lighthouse you can climb, a windmill, a football field, a playground and a tree house.
+  - Play and Join always start the game you picked. The rows on Discover are sorted again all the time, and a tap or A could start the game that had just moved into that place.
+  - Players with this version get a server with the new Zombie Attack maps and the new 3DS Community, not one from an older version (needs the server file of 25 December).
+  - Wii: a crash when you get hurt (the rumble) is fixed.
 
 ### 5.6
 
