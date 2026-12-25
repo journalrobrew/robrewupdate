@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.6
 
+- Bee Swarm is now in the app for everybody: play it from Discover, also offline.
 - Build 5624: Zombie Attack has four new maps (Dead Town, Old Farm, The Docks, Graveyard). The map changes after every boss wave and with every new run. Big waves run smoother, and zombies do not get stuck any more.
 - Build 5623: the Christmas Event map is made anew: an evening Christmas market with a camp fire, stalls, a cabin and strings of lights. Doomspire Brickbattle shows all of its parts again.
 - Build 5622: the Christmas Event (until 30 December): run to the stands for free Christmas clothes and 250,000 BrewBux. Three new shirts in the shop.
