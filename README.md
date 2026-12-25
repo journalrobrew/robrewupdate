@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5701). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5702). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,10 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5702: **things to do in the 3DS Community**
+  - Every few minutes something happens for everybody at once: the **Color Floor** on the stage (stand on the right color, ten rounds), a **Coin Rain** on the square and a hidden **Treasure**.
+  - **Fishing** at the sea and the pond, with a book of 12 fish. The **Village Run**: through the rings and up the lighthouse, against the clock.
+  - Ten **golden shells** to find and three **tasks** on the board every day. Villagers to talk to, and the football is the same ball for everybody now.
 - Build 5701:
   - **Forgot your password?** Set a secret question (your pet's name, your favorite food ...) in Settings. On the log-in page "Forgot Password" asks it and lets you pick a new password.
   - No more being logged out by itself: when the server cannot be reached at the start RoBrew keeps trying, and every console keeps its own log-in (logging in on the Wii signed the 3DS out).

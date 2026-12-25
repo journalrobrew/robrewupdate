@@ -1,6 +1,6 @@
 # After an update: what to do
 
-Three steps, in this order. This example is for 5.7 (build 5701). **It needs the new `goblocks_server.py` (robrew_server_5701.zip)**: the secret question, several consoles per account, more connections at once, and the server fetches the Wii files from GitHub by itself (nothing to join or copy for the Wii any more).
+Three steps, in this order. This example is for 5.7 (build 5702). **It needs the new `goblocks_server.py` (robrew_server_5701.zip)**: the secret question, several consoles per account, more connections at once, and the server fetches the Wii files from GitHub by itself (nothing to join or copy for the Wii any more).
 
 ## 1. Server on the VPS
 
@@ -24,6 +24,6 @@ To remove old games: **Published games**, search by title or maker, then **Remov
 
 ## 3. GitHub release
 
-1. **Draft a new release**, tag `v5.7`, title **RoBrew 5.7 (build 5701)**.
+1. **Draft a new release**, tag `v5.7`, title **RoBrew 5.7 (build 5702)**.
 2. Drag in `RoBrew.cia` and `RoBrew.3dsx` from the folder `v5.7` here (not the ones in the `goblocks3d` folder on the PC: those hold the private SD-card game).
 3. **Publish release**.
