@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5702). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5703). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5703: **the Christmas Event is easy to find again**: Discover on the 3DS opens on it (it was just out of sight above the first row). Open until 30 December, 23:59 (Dutch time).
 - Build 5702: **things to do in the 3DS Community**
   - Every few minutes something happens for everybody at once: the **Color Floor** on the stage (stand on the right color, ten rounds), a **Coin Rain** on the square and a hidden **Treasure**.
   - **Fishing** at the sea and the pond, with a book of 12 fish. The **Village Run**: through the rings and up the lighthouse, against the clock.
