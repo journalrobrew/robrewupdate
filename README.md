@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5704). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5705). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,8 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5705: **scripts can hide any player**: everybody in the game has a Character now, `Transparency` works on every part of every player (head, torso, arms, legs), and `RoBrew.HidePlayer(player)` hides a whole player at once. A player who hides in a script is hidden for the others too.
+- Build 5705: **signing in**: "No socket" is fixed - RoBrew gets the connection going again by itself. **Updating**: no more false "SD card full"; if the console refuses the update, RoBrew tries again and then saves RoBrew.cia for FBI.
 - Build 5704: **the Christmas Event is always there**: on top of Home and Discover, also when you are offline or the server does not say so. Open until 30 December, 23:59 (Dutch time).
 - Build 5703: **the Christmas Event is easy to find again**: Discover on the 3DS opens on it (it was just out of sight above the first row). Open until 30 December, 23:59 (Dutch time).
 - Build 5702: **things to do in the 3DS Community**
