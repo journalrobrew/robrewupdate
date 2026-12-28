@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5707). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5708). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5708: the same build as on the Wii (its menu in a game is laid out differently). Nothing changes on the 3DS.
 - Build 5707: the same build as on the Wii, which has a new menu and new app pages made for a TV. Nothing changes on the 3DS.
 - Build 5706: the menu in a game: "Record" no longer runs through the line above Leave and Reset.
 - Build 5705: **scripts can hide any player**: everybody in the game has a Character now, `Transparency` works on every part of every player (head, torso, arms, legs), and `RoBrew.HidePlayer(player)` hides a whole player at once. A player who hides in a script is hidden for the others too.
