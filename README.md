@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5711). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5712). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5712: Donation Plaza is easier to read: gifts in one line at the top, what everybody got in the player list, and one card for the stand you are at.
 - Build 5711: New game: Donation Plaza - claim a stand, write on it and give each other BrewBux, with coins, light and your avatars. Moderators: the RoBrew account can make players moderator.
 - Build 5710: the same build as on the Wii (new Home, game page, Friends and Settings for a TV). Nothing changes on the 3DS.
 - Build 5709: the same build as on the Wii (a new look for its menu in a game). Nothing changes on the 3DS.
