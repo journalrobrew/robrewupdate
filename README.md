@@ -4,7 +4,7 @@ RoBrew is a homebrew game for the Nintendo 3DS: build your own places, script th
 Our goal is to bring RoBrew to all JailBroken consoles starting with the 3DS.
 When sharing the QR code make sure its linked to this page
 
-Current version: **5.7** (build 5716). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
+Current version: **5.7** (build 5720). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
 ## Download
 
@@ -28,6 +28,7 @@ The server refuses versions older than the required build, so an old app has to 
 
 ### 5.7
 
+- Build 5720: **Updating from inside the app works again on a real 3DS** (error C8E083FC: every RoBrew.cia had version number 0, and a 3DS does not install the same number twice). Choose your own buttons: Settings > Buttons, or Settings in the in-game menu (the camera on the D-Pad, ZR uses your tool on a New 3DS). Mix bodies: torso, arms and legs from different bodies (Avatar > Body). Clothes follow the Woman, Man and Neutral bodies instead of lying around them like a box. Jumps are equally high at every frame rate. You no longer slide off the side of a truss: pull back to climb down, A to jump off. The Pinstripe Fedora has its stripes. A lost connection is noticed sooner and can no longer slow the console down. Icons for the PS Vita, DSi and PSP next to names.
 - Build 5716: The RoBrew and Community labels are gone from the pictures of games: who made a game stands under its name.
 - Build 5715: Donation Plaza has its own map now: a round road with 22 wooden stands, lamps, benches, cliffs and a shop where you can buy clothes. The pictures of games in Discover are complete again.
 - Build 5714: New Home and Discover, Donation Plaza with a new map, new stands and your own donation buttons, a new Daily Brew map, Trail Ranger and Ironwood clothes, server size up to 10 for your own games, and a more reliable animation editor in RoBrew Studio.
