@@ -6,6 +6,8 @@ When sharing the QR code make sure its linked to this page
 
 Current version: **5.7** (build 5721). On a Wii? See [RoBrew for Wii](https://github.com/journalrobrew/robrewforwii) - both get their updates at the same time.
 
+Also on the [PS Vita](https://github.com/journalrobrew/robrewforpsvita), the [PSP](https://github.com/journalrobrew/-robrewforpsp) and the [Nintendo DSi](https://github.com/journalrobrew/-robrewfordsi) (beta).
+
 ## Download
 
 The files are in the folder [`v5.7`](v5.7) and in the latest release. Every older download folder (and `latest`) holds the same newest build, so old QR codes still work.
